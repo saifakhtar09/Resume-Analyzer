@@ -52,7 +52,7 @@ cd server && npm install
 
 ### 2. Environment Setup
 
-Create a `.env` file in the root directory:
+Create a `.env` file in the server folder or root directory:
 
 ```env
 OPENAI_API_KEY=your_openai_api_key_here
